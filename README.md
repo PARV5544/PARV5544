@@ -22,6 +22,7 @@ I build high-throughput backend services, event-driven microservices, and halluc
 | **[vectorpulse-analytics](https://github.com/PARV5544/vectorpulse-analytics)** | High-throughput tabular analytics & PCA engine with Redis caching & 90%+ test coverage | Python, FastAPI, NumPy, Pandas, Redis, Docker |
 | **[eventflow-microservices](https://github.com/PARV5544/eventflow-microservices)** | Multi-tenant provisioning platform with Spring Boot, FastAPI, Kafka DLQ & OAuth2/JWT | Java, Spring Boot, FastAPI, Kafka, Redis |
 | **[rag-eval-ci](https://github.com/PARV5544/rag-eval-ci)** | Lightweight CLI & GitHub Action for automated RAG faithfulness & hallucination CI gates | Python, CLI, GitHub Actions, PyTest |
+| **[reviewsense-lite](https://github.com/PARV5544/reviewsense-lite)** | CPU-only negation-aware NLP & TF-IDF sentiment analyzer for mobile product reviews (<25 MB RAM) | Python, TF-IDF, NLP, CLI, Web UI |
 
 ---
 
